@@ -80,7 +80,7 @@ set(LIBRARIES
   gobject-2.0
   cv_bridge::cv_bridge
   image_transport::image_transport
-  ${YAML_CPP_LIBRARY_DIRS}
+  yaml-cpp::yaml-cpp
 )
 
 add_library(${LIBRARY_NAME} SHARED
